@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#173c72">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Chowdary Jobs">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <title>Chowdary Jobs</title>
+  <style>
+    :root{--navy:#173c72;--ink:#14233b;--muted:#68778d;--bg:#f4f7fb;--line:#e3e9f1;--green:#16834a}
+    *{box-sizing:border-box} body{margin:0;background:var(--bg);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink)}
+    header{background:linear-gradient(135deg,#173c72,#245da0);color:#fff;padding:22px 18px 26px;border-radius:0 0 24px 24px}
+    .brand{display:flex;align-items:center;gap:12px}.logo{width:46px;height:46px;border-radius:14px;background:#fff;color:var(--navy);display:grid;place-items:center;font-size:24px;font-weight:800}
+    h1{font-size:21px;margin:0} .sub{font-size:12px;opacity:.82;margin-top:3px}
+    main{padding:16px;max-width:760px;margin:auto}.hello{font-size:13px;color:#dce8f8;margin-top:22px}
+    .hero{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px;margin-top:-2px;box-shadow:0 6px 22px #18385d0b}
+    .eyebrow{font-size:11px;color:var(--muted);font-weight:700;letter-spacing:.08em}.role{font-size:21px;font-weight:800;margin:7px 0}
+    .chips{display:flex;flex-wrap:wrap;gap:7px}.chip{font-size:11px;background:#edf3fb;color:#244b7d;padding:6px 9px;border-radius:20px}
+    .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:13px 0}.stat{background:#fff;border:1px solid var(--line);padding:14px;border-radius:15px}.num{font-size:25px;font-weight:800}.small{font-size:11px;color:var(--muted);margin-top:3px}
+    h2{font-size:16px;margin:22px 0 10px}.card{background:#fff;border:1px solid var(--line);border-radius:15px;padding:14px;margin:9px 0}
+    .jobtop{display:flex;justify-content:space-between;gap:10px}.jobtitle{font-size:14px;font-weight:750}.company{font-size:12px;color:var(--muted);margin-top:4px}
+    .match{font-size:11px;font-weight:700;color:var(--green);white-space:nowrap}.actions{display:flex;gap:8px;margin-top:12px}
+    button,.btn{border:0;border-radius:10px;padding:10px 12px;font-weight:700;font-size:12px;background:var(--navy);color:white;cursor:pointer}
+    button.secondary{background:#edf2f8;color:#23456f}.bar{display:flex;gap:8px;flex-wrap:wrap}.bar button{flex:1}
+    .note{font-size:11px;line-height:1.5;color:var(--muted)} input,select{width:100%;padding:12px;border:1px solid var(--line);border-radius:11px;background:white;font:inherit;margin:7px 0}
+    .tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin:16px 0}.tabs button{background:#e7edf5;color:#35506f}.tabs button.active{background:var(--navy);color:#fff}
+    .hidden{display:none!important} footer{text-align:center;color:var(--muted);font-size:10px;padding:22px}
+  </style>
+</head>
+<body>
+<header>
+  <div class="brand"><div class="logo">CJ</div><div><h1>Chowdary Jobs</h1><div class="sub">Your personal job search assistant</div></div></div>
+  <div class="hello">YOUR JOB SEARCH WORKSPACE</div>
+</header>
+<main>
+  <section class="hero">
+    <div class="eyebrow">TARGET ROLE</div><div class="role">PL/SQL Developer</div>
+    <div class="chips"><span class="chip">India</span><span class="chip">Oracle SQL</span><span class="chip">PL/SQL</span><span class="chip">7 years* experience</span></div>
+    <p class="note">*Please verify and edit your experience and locations after uploading your latest resume.</p>
+  </section>
+  <section class="stats">
+    <div class="stat"><div class="num" id="savedCount">0</div><div class="small">Saved jobs</div></div>
+    <div class="stat"><div class="num" id="appliedCount">0</div><div class="small">Applications tracked</div></div>
+  </section>
+  <div class="tabs">
+    <button class="active" data-tab="discover">Discover</button><button data-tab="tracker">My tracker</button><button data-tab="profile">Profile</button>
+  </div>
+  <section id="discover">
+    <h2>Job search</h2>
+    <input id="keywords" value="PL/SQL Developer" aria-label="Job keywords">
+    <select id="location"><option>India</option><option>Hyderabad</option><option>Bengaluru</option><option>Chennai</option><option>Pune</option><option>Remote</option></select>
+    <div class="bar"><button onclick="searchLinks()">Search job platforms</button><button class="secondary" onclick="showNotice()">Add resume</button></div>
+    <h2>Open job searches</h2>
+    <div class="card"><div class="jobtitle">Search Naukri</div><div class="company">Find PL/SQL Developer vacancies</div><div class="actions"><button onclick="openSearch('naukri')">Open Naukri</button></div></div>
+    <div class="card"><div class="jobtitle">Search LinkedIn</div><div class="company">Find relevant professional opportunities</div><div class="actions"><button onclick="openSearch('linkedin')">Open LinkedIn</button></div></div>
+    <div class="card"><div class="jobtitle">Search Indeed</div><div class="company">Search jobs across India</div><div class="actions"><button onclick="openSearch('indeed')">Open Indeed</button></div></div>
+    <div class="card"><div class="jobtitle">Search Foundit</div><div class="company">Explore matching job listings</div><div class="actions"><button onclick="openSearch('foundit')">Open Foundit</button></div></div>
+    <p class="note">This starter opens live platform search pages. It does not yet read listings or submit applications automatically. Platform-approved integrations and secure account authorization are needed for that.</p>
+  </section>
+  <section id="tracker" class="hidden">
+    <h2>Application tracker</h2><div class="card"><input id="company" placeholder="Company name"><input id="job" placeholder="Job title"><select id="status"><option>Interested</option><option>Applied</option><option>Interview</option><option>Rejected</option><option>Offer</option></select><button onclick="addApplication()">Add to tracker</button></div>
+    <div id="applications"></div>
+  </section>
+  <section id="profile" class="hidden">
+    <h2>Your profile</h2>
+    <div class="card"><label class="note">Target role</label><input value="PL/SQL Developer" id="role"><label class="note">Experience (years)</label><input type="number" value="7" id="experience"><label class="note">Preferred locations</label><input value="India, Hyderabad, Bengaluru" id="places"><label class="note">Resume</label><input type="file" accept=".pdf,.doc,.docx" id="resume"><p class="note" id="resumeName">No resume selected. Your resume is not uploaded to a server by this demo.</p><button onclick="saveProfile()">Save profile</button></div>
+    <p class="note">Your tracker and profile are stored locally in this browser on this iPhone. Keep a separate copy of important application details.</p>
+  </section>
+</main>
+<footer>Chowdary Jobs · Starter version · Secure platform connections are not configured</footer>
+<script>
+const $=id=>document.getElementById(id);
+let apps=JSON.parse(localStorage.getItem('cj_apps')||'[]');
+function render(){ $('savedCount').textContent='0';$('appliedCount').textContent=apps.filter(a=>a.status==='Applied'||a.status==='Interview'||a.status==='Offer').length;
+$('applications').innerHTML=apps.length?apps.map((a,i)=>`<div class="card"><div class="jobtitle">${esc(a.job)}</div><div class="company">${esc(a.company)} · ${esc(a.status)}</div><div class="actions"><button class="secondary" onclick="removeApp(${i})">Remove</button></div></div>`).join(''):'<p class="note">No applications tracked yet. Add one above.</p>'; }
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function addApplication(){let company=$('company').value.trim(),job=$('job').value.trim();if(!company||!job){alert('Enter company and job title.');return;}apps.unshift({company,job,status:$('status').value});localStorage.setItem('cj_apps',JSON.stringify(apps));$('company').value='';$('job').value='';render();}
+function removeApp(i){apps.splice(i,1);localStorage.setItem('cj_apps',JSON.stringify(apps));render();}
+function searchLinks(){['naukri','linkedin','indeed','foundit'].forEach(openSearch);}
+function openSearch(p){let q=encodeURIComponent(($('keywords').value||'PL/SQL Developer')+' '+$('location').value);let urls={naukri:'https://www.naukri.com/'+q.replace(/%20/g,'-')+'-jobs',linkedin:'https://www.linkedin.com/jobs/search/?keywords='+q,indeed:'https://in.indeed.com/jobs?q='+q,foundit:'https://www.foundit.in/srp/results?query='+q};window.open(urls[p],'_blank');}
+function showNotice(){alert('Resume selection is available in Profile. This starter keeps the file on your device; secure resume parsing will be added in a later version.');document.querySelector('[data-tab=profile]').click();}
+function saveProfile(){alert('Profile saved in this browser.');localStorage.setItem('cj_profile',JSON.stringify({role:$('role').value,experience:$('experience').value,places:$('places').value}));}
+$('resume').addEventListener('change',e=>{$('resumeName').textContent=e.target.files[0]?.name||'No resume selected';});
+document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-tab]').forEach(x=>x.classList.toggle('active',x===b));['discover','tracker','profile'].forEach(id=>$(id).classList.toggle('hidden',id!==b.dataset.tab));}));
+if('serviceWorker' in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
+render();
+</script>
+</body></html>
