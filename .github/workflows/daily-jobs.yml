@@ -1,8 +1,7 @@
 
-
 name: Chowdary Jobs Daily Update
 
-on: 
+on:
   schedule:
     - cron: '30 3 * * *'
   workflow_dispatch:
@@ -12,11 +11,23 @@ permissions:
 
 jobs:
   daily-check:
+    name: Daily Job Automation
     runs-on: ubuntu-latest
 
     steps:
       - name: Start daily job update
         run: |
-          echo "Chowdary Jobs daily workflow started"
-          echo "Scheduled time: 9:00 AM India time"
-          echo "Next step: connect company job feeds"
+          echo "================================"
+          echo "CHOWDARY JOBS"
+          echo "Daily automation started"
+          echo "================================"
+          echo "Date: $(date)"
+          echo "Scheduled time: 9:00 AM IST"
+          echo "Target companies: 50"
+          echo "Preferred locations: Bangalore, Hyderabad"
+          echo "Experience: 7 years"
+          echo "Expected salary: 18-25 LPA"
+          echo "Skills: Oracle SQL, PL/SQL, Banking Technology"
+          echo "Job feed integration: Pending next step"
+          echo "================================"
+          echo "Workflow completed successfully"
