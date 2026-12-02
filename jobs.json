@@ -1,11 +1,17 @@
+
 {
-  "updated_at": "2026-12-02T10:58:47.521973+00:00",
-  "total_checked": 20,
+  "updated_at": "Not updated yet",
+  "total_checked": 0,
   "matching_jobs": 0,
+  "target_company_matches": 0,
   "companies_searched": 50,
+  "companies_configured": 50,
   "locations_searched": [
     "Bangalore",
     "Hyderabad"
   ],
+  "search_terms": [],
+  "successful_searches": 0,
+  "failed_searches": 0,
   "jobs": []
 }
