@@ -138,6 +138,10 @@
         <button onclick="openSearch('foundit')">Open Foundit</button>
       </div>
     </div>
+ 
+<h2>50 Target Companies</h2>
+<p class="note">Explore Oracle, PL/SQL, Banking Technology and Database Developer jobs across your preferred locations.</p>
+<div id="companyList"></div>
 
     <h2>Your matching skills</h2>
     <div class="card">
@@ -280,6 +284,40 @@ function searchLinks(){
   openSearch('foundit');
 }
 
+const companies = [
+  "Accenture","TCS","Infosys","Wipro","HCLTech",
+  "Cognizant","Capgemini","LTIMindtree","Tech Mahindra","Mphasis",
+  "Deloitte","EY","PwC","KPMG","IBM",
+  "DXC Technology","CGI","NTT DATA","Fujitsu","Persistent Systems",
+  "Wells Fargo","JPMorgan Chase","Goldman Sachs","Morgan Stanley","HSBC",
+  "Barclays","Deutsche Bank","Citi","State Street","FIS",
+  "Oracle","SAP","Microsoft","Amazon","Google",
+  "Hewlett Packard Enterprise","Dell Technologies","Cisco","Red Hat","ServiceNow",
+  "Synechron","PureSoftware","Hexaware","Coforge","Birlasoft",
+  "Zensar Technologies","UST","EPAM Systems","Virtusa","Mastek"
+];
+
+function renderCompanies(){
+  $('companyList').innerHTML = companies.map((name,i) => `
+    <div class="card">
+      <div class="jobtitle">${esc(name)}</div>
+      <div class="company">Oracle / PL-SQL job opportunities</div>
+      <div class="actions">
+        <button onclick="searchCompany(${i})">Find jobs</button>
+      </div>
+    </div>
+  `).join('');
+}
+
+function searchCompany(i){
+  const query = companies[i] +
+    ' careers Oracle PL SQL Developer Bangalore Hyderabad';
+  window.open(
+    'https://www.google.com/search?q=' + encodeURIComponent(query),
+    '_blank'
+  );
+}
+
 function saveProfile(){
   let profile={
     name:$('name').value,
@@ -319,6 +357,7 @@ if(saved){
   });
 }
 
+renderCompanies();
 render();
 </script>
 </body>
