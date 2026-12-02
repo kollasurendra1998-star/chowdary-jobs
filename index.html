@@ -1,5 +1,4 @@
 
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -91,6 +90,7 @@ input,select,textarea {
   border-radius:11px;background:white;font:inherit;
   margin:7px 0;color:var(--ink);
 }
+textarea {resize:vertical;line-height:1.5;}
 .tabs {
   display:grid;grid-template-columns:repeat(3,1fr);
   gap:7px;margin:16px 0;
@@ -118,6 +118,12 @@ a.joblink {color:#245da0;font-size:12px;font-weight:700;}
   align-items:center;gap:8px;
 }
 .section-heading h2 {margin-bottom:10px;}
+.prep-heading {margin-top:0;}
+.prep-box {
+  border:1px solid #cbd9eb;
+  background:#f8fbff;
+}
+.success-note {color:var(--green);font-weight:700;}
 </style>
 </head>
 
@@ -192,9 +198,53 @@ a.joblink {color:#245da0;font-size:12px;font-weight:700;}
   </div>
 
   <p class="note" id="feedStatus">Checking job feed...</p>
+
   <div id="jobList">
     <div class="empty">Loading matching jobs...</div>
   </div>
+
+  <!-- APPLICATION PREPARATION PANEL -->
+  <section id="applicationPrep" class="card prep-box hidden">
+
+    <h2 class="prep-heading">Prepare your application</h2>
+
+    <div class="jobtitle" id="prepJobTitle"></div>
+    <div class="company" id="prepCompany"></div>
+
+    <p class="note">
+      Review this application email and make any changes before sending.
+    </p>
+
+    <label class="note">Application email</label>
+    <textarea id="applicationEmail" rows="14"></textarea>
+
+    <div class="actions">
+      <button onclick="copyApplicationEmail()">Copy email</button>
+
+      <button class="secondary" onclick="openGmailDraft()">
+        Open Gmail draft
+      </button>
+
+      <button class="secondary" onclick="openPreparedJob()">
+        Open job application
+      </button>
+    </div>
+
+    <div class="actions">
+      <button onclick="markPreparedAsApplied()">
+        Mark as Applied
+      </button>
+
+      <button class="secondary" onclick="closeApplicationPrep()">
+        Close
+      </button>
+    </div>
+
+    <p class="note" id="prepMessage">
+      No application has been submitted. Review and submit it yourself.
+    </p>
+
+  </section>
 
   <h2>Saved jobs</h2>
   <div id="savedJobs"></div>
@@ -259,9 +309,9 @@ a.joblink {color:#245da0;font-size:12px;font-weight:700;}
   </div>
 
   <p class="note">
-    Job listings depend on configured company feeds. Applications open
-    on the employer's website. This app does not automatically submit
-    applications.
+    Job listings depend on the configured job collector. Applications
+    open on the employer's website. This app prepares application emails
+    but does not automatically submit applications.
   </p>
 
 </section>
@@ -341,85 +391,31 @@ a.joblink {color:#245da0;font-size:12px;font-weight:700;}
 const $ = id => document.getElementById(id);
 
 const companies = [
-  "Accenture",
-  "TCS",
-  "Infosys",
-  "Wipro",
-  "HCLTech",
-  "Cognizant",
-  "Capgemini",
-  "LTIMindtree",
-  "Tech Mahindra",
-  "Mphasis",
-  "Deloitte",
-  "EY",
-  "PwC",
-  "KPMG",
-  "IBM",
-  "DXC Technology",
-  "CGI",
-  "NTT DATA",
-  "Fujitsu",
-  "Persistent Systems",
-  "Wells Fargo",
-  "JPMorgan Chase",
-  "Goldman Sachs",
-  "Morgan Stanley",
-  "HSBC",
-  "Barclays",
-  "Deutsche Bank",
-  "Citi",
-  "State Street",
-  "FIS",
-  "Oracle",
-  "SAP",
-  "Microsoft",
-  "Amazon",
-  "Google",
-  "Hewlett Packard Enterprise",
-  "Dell Technologies",
-  "Cisco",
-  "Red Hat",
-  "ServiceNow",
-  "Synechron",
-  "PureSoftware",
-  "Hexaware",
-  "Coforge",
-  "Birlasoft",
-  "Zensar Technologies",
-  "UST",
-  "EPAM Systems",
-  "Virtusa",
-  "Mastek"
+  "Accenture","TCS","Infosys","Wipro","HCLTech",
+  "Cognizant","Capgemini","LTIMindtree","Tech Mahindra",
+  "Mphasis","Deloitte","EY","PwC","KPMG","IBM",
+  "DXC Technology","CGI","NTT DATA","Fujitsu",
+  "Persistent Systems","Wells Fargo","JPMorgan Chase",
+  "Goldman Sachs","Morgan Stanley","HSBC","Barclays",
+  "Deutsche Bank","Citi","State Street","FIS","Oracle",
+  "SAP","Microsoft","Amazon","Google",
+  "Hewlett Packard Enterprise","Dell Technologies",
+  "Cisco","Red Hat","ServiceNow","Synechron",
+  "PureSoftware","Hexaware","Coforge","Birlasoft",
+  "Zensar Technologies","UST","EPAM Systems","Virtusa","Mastek"
 ];
 
 const SKILLS = [
-  "oracle",
-  "pl/sql",
-  "plsql",
-  "sql",
-  "procedure",
-  "function",
-  "package",
-  "trigger",
-  "cursor",
-  "bulk collect",
-  "forall",
-  "sql tuning",
-  "sql loader",
-  "data migration",
-  "obpm",
-  "obbrn",
-  "obtf",
-  "obtr",
-  "obelcm",
-  "obcl",
-  "autosys"
+  "oracle","pl/sql","plsql","sql","procedure",
+  "function","package","trigger","cursor","bulk collect",
+  "forall","sql tuning","sql loader","data migration",
+  "obpm","obbrn","obtf","obtr","obelcm","obcl","autosys"
 ];
 
 let apps = readStore("cj_apps", []);
 let savedJobs = readStore("cj_saved_jobs", []);
 let jobs = [];
+let preparedJob = null;
 
 function readStore(key, fallback) {
   try {
@@ -466,13 +462,9 @@ function renderCompanies() {
   $("companyList").innerHTML = companies.map((name,index) => `
     <div class="card">
       <div class="jobtitle">${esc(name)}</div>
-      <div class="company">
-        Oracle / PL-SQL job opportunities
-      </div>
+      <div class="company">Oracle / PL-SQL job opportunities</div>
       <div class="actions">
-        <button onclick="searchCompany(${index})">
-          Find jobs
-        </button>
+        <button onclick="searchCompany(${index})">Find jobs</button>
       </div>
     </div>
   `).join("");
@@ -570,7 +562,6 @@ function saveJob(index) {
   }
 
   savedJobs.unshift(job);
-
   writeStore("cj_saved_jobs",savedJobs);
 
   renderSavedJobs();
@@ -580,7 +571,6 @@ function saveJob(index) {
 
 function removeSavedJob(index) {
   savedJobs.splice(index,1);
-
   writeStore("cj_saved_jobs",savedJobs);
 
   renderSavedJobs();
@@ -603,7 +593,7 @@ function renderJobs() {
       <div class="empty">
         No matching jobs are available in the current feed.
         <br>
-        Company feeds must be configured first.
+        Check the location or keywords, or refresh jobs.
       </div>
     `;
     return;
@@ -635,7 +625,7 @@ function renderJobs() {
         </div>
 
         <p class="note">
-          Source: ${esc(job.source || "Company career feed")}
+          Source: ${esc(job.source || "Job feed")}
         </p>
 
         <div class="actions">
@@ -646,8 +636,12 @@ function renderJobs() {
             ${saved ? "Saved" : "Save job"}
           </button>
 
+          <button onclick="prepareApplication(${index})">
+            Prepare application
+          </button>
+
           ${url ? `
-            <button onclick="openJob(${index})">
+            <button class="secondary" onclick="openJob(${index})">
               Apply on company site
             </button>
           ` : ""}
@@ -711,6 +705,184 @@ function renderSavedJobs() {
   }).join("");
 }
 
+/* APPLICATION PREPARATION */
+
+function prepareApplication(index) {
+
+  const job = jobs[index];
+
+  if (!job) {
+    alert("Job details are not available.");
+    return;
+  }
+
+  preparedJob = job;
+
+  const profile = readStore("cj_profile", {});
+
+  const name = profile.name || $("name").value || "Kolla Surendra";
+  const role = profile.role || $("role").value || "Senior Oracle PL/SQL Developer";
+  const experience = profile.experience || $("experience").value || "7";
+  const salary = profile.salary || $("salary").value || "18–25 LPA";
+  const places = profile.places || $("places").value || "Bangalore, Hyderabad";
+  const skills = profile.skills || $("skills").value;
+
+  const jobUrl = safeUrl(job.url);
+
+  const subject =
+    "Application for " + (job.title || role) +
+    " - " + (job.company || "");
+
+  const email = `Dear Hiring Team,
+
+I am writing to express my interest in the ${job.title || role} position at ${job.company || "your organization"}.
+
+I have approximately ${experience} years of experience in Oracle SQL and PL/SQL development. My technical experience includes Oracle SQL, PL/SQL, procedures, functions, packages, triggers, cursors, performance tuning, data migration and banking technology.
+
+My key skills include:
+${skills}
+
+My preferred locations are ${places}.
+My expected CTC is ${salary}.
+
+I would appreciate the opportunity to discuss how my experience can contribute to your team.
+
+Please find my resume attached for your consideration.
+
+Job title: ${job.title || ""}
+Company: ${job.company || ""}
+Job location: ${job.location || ""}
+Job link: ${jobUrl || "Please open the job listing"}
+
+Regards,
+${name}`;
+
+  $("prepJobTitle").textContent = job.title || "Job application";
+  $("prepCompany").textContent =
+    (job.company || "Company not specified") +
+    " · " + (job.location || "Location not specified");
+
+  $("applicationEmail").value =
+    "Subject: " + subject + "\n\n" + email;
+
+  $("prepMessage").textContent =
+    "Review the email. Attach your resume yourself before sending.";
+
+  $("applicationPrep").classList.remove("hidden");
+
+  $("applicationPrep").scrollIntoView({
+    behavior:"smooth",
+    block:"start"
+  });
+}
+
+async function copyApplicationEmail() {
+
+  const text = $("applicationEmail").value;
+
+  try {
+    await navigator.clipboard.writeText(text);
+    $("prepMessage").textContent = "Application email copied.";
+  } catch (error) {
+    $("applicationEmail").select();
+
+    try {
+      document.execCommand("copy");
+      $("prepMessage").textContent = "Application email copied.";
+    } catch (copyError) {
+      $("prepMessage").textContent =
+        "Please select and copy the email manually.";
+    }
+  }
+}
+
+function openGmailDraft() {
+
+  if (!preparedJob) {
+    alert("Prepare an application first.");
+    return;
+  }
+
+  const content = $("applicationEmail").value;
+  const lines = content.split("\n");
+
+  const subjectLine = lines.find(line =>
+    line.startsWith("Subject:")
+  );
+
+  const subject = subjectLine
+    ? subjectLine.replace("Subject:","").trim()
+    : "Job application";
+
+  const body = content
+    .replace(/^Subject:.*\n\n/,"");
+
+  const gmailUrl =
+    "https://mail.google.com/mail/?view=cm&fs=1" +
+    "&to=" +
+    "&su=" + encodeURIComponent(subject) +
+    "&body=" + encodeURIComponent(body);
+
+  window.open(gmailUrl,"_blank");
+}
+
+function openPreparedJob() {
+
+  const url = safeUrl(preparedJob?.url);
+
+  if (url) {
+    window.open(url,"_blank");
+  } else {
+    alert("No valid application link is available for this job.");
+  }
+}
+
+function markPreparedAsApplied() {
+
+  if (!preparedJob) {
+    alert("Prepare an application first.");
+    return;
+  }
+
+  const company = preparedJob.company || "Unknown company";
+  const job = preparedJob.title || "Unknown job";
+
+  const alreadyAdded = apps.some(application =>
+    application.company === company &&
+    application.job === job
+  );
+
+  if (alreadyAdded) {
+    alert("This job is already in your tracker.");
+    return;
+  }
+
+  apps.unshift({
+    company:company,
+    job:job,
+    status:"Applied",
+    url:safeUrl(preparedJob.url),
+    date:new Date().toLocaleDateString()
+  });
+
+  writeStore("cj_apps",apps);
+
+  renderApplications();
+  updateCounts();
+
+  $("prepMessage").textContent =
+    "Added to your tracker as Applied. Make sure you have actually submitted the application.";
+
+  alert("Job added to your application tracker.");
+}
+
+function closeApplicationPrep() {
+  $("applicationPrep").classList.add("hidden");
+  preparedJob = null;
+}
+
+/* JOB FEED */
+
 async function loadJobs() {
 
   $("feedStatus").textContent = "Checking jobs.json...";
@@ -734,7 +906,8 @@ async function loadJobs() {
       "Last update: " +
       (data.updated_at || "Date not provided") +
       " · Vacancies checked: " +
-      (data.total_checked ?? "Unknown");
+      (data.total_checked ?? "Unknown") +
+      " · Jobs found: " + jobs.length;
 
     renderJobs();
 
@@ -749,6 +922,8 @@ async function loadJobs() {
   }
 }
 
+/* APPLICATION TRACKER */
+
 function addApplication() {
 
   const company = $("company").value.trim();
@@ -762,7 +937,8 @@ function addApplication() {
   apps.unshift({
     company:company,
     job:job,
-    status:$("status").value
+    status:$("status").value,
+    date:new Date().toLocaleDateString()
   });
 
   writeStore("cj_apps",apps);
@@ -799,6 +975,19 @@ function renderApplications() {
           ${esc(application.status)}
         </div>
 
+        <p class="note">
+          ${application.date ? "Date: " + esc(application.date) : ""}
+        </p>
+
+        ${application.url ? `
+          <a class="joblink"
+             href="${esc(application.url)}"
+             target="_blank"
+             rel="noopener">
+             View job
+          </a>
+        ` : ""}
+
         <div class="actions">
           <button class="secondary"
             onclick="removeApp(${index})">
@@ -810,6 +999,8 @@ function renderApplications() {
     `).join("")
     : '<div class="empty">No applications tracked yet. Add one above.</div>';
 }
+
+/* PROFILE */
 
 function saveProfile() {
 
@@ -833,9 +1024,11 @@ $("resume").addEventListener("change",event => {
 
   $("resumeName").textContent = file
     ? "Selected: " + file.name +
-      ". This file has not been uploaded."
+      ". This file has not been uploaded. Attach it manually to your email."
     : "No resume selected.";
 });
+
+/* NAVIGATION */
 
 document.querySelectorAll("[data-tab]").forEach(button => {
 
@@ -859,6 +1052,8 @@ document.querySelectorAll("[data-tab]").forEach(button => {
 $("location").addEventListener("change",renderJobs);
 $("keywords").addEventListener("input",renderJobs);
 
+/* LOAD SAVED PROFILE */
+
 const profile = readStore("cj_profile",null);
 
 if (profile) {
@@ -873,6 +1068,8 @@ if (profile) {
     });
 
 }
+
+/* START APP */
 
 renderCompanies();
 renderApplications();
