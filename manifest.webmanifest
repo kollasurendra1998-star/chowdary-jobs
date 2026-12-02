@@ -1,8 +1,12 @@
+
 {
   "name": "Chowdary Jobs",
   "short_name": "Chowdary Jobs",
+  "description": "Personalized Oracle PL/SQL job search assistant",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
+  "orientation": "portrait",
   "background_color": "#f4f7fb",
   "theme_color": "#173c72",
   "icons": [
@@ -10,7 +14,7 @@
       "src": "icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
-      "purpose": "any maskable"
+      "purpose": "any"
     }
   ]
 }
