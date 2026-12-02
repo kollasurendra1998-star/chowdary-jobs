@@ -4,6 +4,7 @@ name: Chowdary Jobs Daily Update
 on:
   schedule:
     - cron: '30 3 * * *'
+
   workflow_dispatch:
 
 permissions:
@@ -27,10 +28,10 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Collect job openings
+      - name: Collect jobs
         run: python job_collector.py
 
-      - name: Save updated jobs
+      - name: Commit updated jobs
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -39,5 +40,5 @@ jobs:
             git commit -m "Update daily job listings"
             git push
           else
-            echo "No job listing changes."
+            echo "No changes to jobs.json"
           fi
