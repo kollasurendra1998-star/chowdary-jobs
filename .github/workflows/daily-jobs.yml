@@ -1,1 +1,22 @@
 
+
+name: Chowdary Jobs Daily Update
+
+on:
+  schedule:
+    - cron: '30 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  daily-check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Start daily job update
+        run: |
+          echo "Chowdary Jobs daily workflow started"
+          echo "Scheduled time: 9:00 AM India time"
+          echo "Next step: connect company job feeds"
