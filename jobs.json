@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-03T01:52:55.084938+00:00",
-  "total_checked": 67,
-  "matching_jobs": 18,
+  "updated_at": "2026-12-03T05:45:54.198440+00:00",
+  "total_checked": 71,
+  "matching_jobs": 20,
   "target_company_matches": 6,
   "companies_searched": 50,
   "companies_configured": 50,
@@ -251,6 +251,32 @@
       "url": "https://in.indeed.com/viewjob?jk=0034d55cc3387a57",
       "source": "indeed",
       "date_posted": "2026-12-02"
+    },
+    {
+      "title": "Oracle SOA Developer (Oracle Fusion Middleware)",
+      "company": "Frontend Arts Inc",
+      "target_company": false,
+      "matched_company": "",
+      "location": "Hyderabad",
+      "search_location": "Hyderabad",
+      "description": "Frontend Arts brings together deep industry expertise and the latest IT advancements to deliver world-class digital transformation services to our clients. We partner with leading companies across industries to create innovative solutions that drive performance and growth. We are focused in technology innovation to accelerate the digital transformation of our customers, end users with a modern process driven development cycle ensuring high quality and scalable solutions that is compliant, secure, high performance and reliable.\n\n**Key Responsibilities:**\n\n* Design, develop, and implement enterprise integration solutions using **Oracle SOA Suite** and **Oracle Service Bus (OSB)**.\n* Build and maintain composite applications, BPEL processes, business services, proxy services, and mediation flows.\n* Design and implement scalable Service-Oriented Architecture (SOA) and Enterprise Service Bus (ESB) solutions.\n* Develop and support SOAP and REST-based integrations across enterprise applications.\n* Analyze existing integration landscapes and recommend optimized architectural solutions.\n* Troubleshoot, debug, and resolve complex integration and middleware issues.\n* Perform performance tuning and optimization of SOA composites and OSB services.\n* Conduct unit testing, integration testing, and support UAT activities.\n* Prepare and maintain technical design documents, integration specifications, deployment guides, and operational runbooks.\n* Collaborate with Business Analysts, Solution Architects, Project Managers, and Development teams throughout the project lifecycle.\n* Support production environments and participate in incident management, root cause analysis, and continuous improvement initiatives.\n* Ensure adherence to enterprise integration standards, best practices, and governance frameworks.\n\n**Required Qualifications:**\n\n* Bachelor's Degree in Computer Science, Information Technology, Engineering, or a related discipline.\n* Minimum **5+ years of hands-on experience** in Oracle Fusion Middleware technologies.\n* Strong expertise in:\n* Oracle SOA Suite\n* Oracle Service Bus (OSB)\n* BPEL Process Manager\n* Oracle BPM\n* Oracle WebLogic Server\n* Enterprise Service Bus (ESB) Architecture\n* Solid understanding of Service-Oriented Architecture (SOA) principles and integration patterns.\n* Experience with:\n* SOAP & REST Web Services\n* XML, XSD, XSLT, XPath, XQuery, and WSDL\n* Service orchestration and message transformation\n* Proficiency in:\n* Oracle JDeveloper\n* Oracle Service Bus Console\n* SOA Composer\n* Working knowledge of Oracle Database, SQL, and PL/SQL.\n* Familiarity with Linux/Unix environments and shell scripting.\n* Strong analytical, problem-solving, and troubleshooting capabilities.\n* Excellent written and verbal communication skills.\n\n**Preferred Qualifications:**\n\n* Experience working with **Azure Integration Services**, including:\n* Azure Logic Apps\n* Azure Functions\n* Azure Service Bus\n* Azure API Management (APIM)\n* Hands-on experience with:\n* Azure Data Factory (ADF)\n* Azure Databricks\n* Strong understanding of:\n* RESTful APIs\n* JSON\n* XML\n* OAuth 2.0 Authentication\n* Experience with GitHub-based source control and branching strategies.\n* Knowledge of Terraform and Infrastructure as Code (IaC) practices.\n* Exposure to CI/CD pipelines and cloud-native integration architectures.\n* Experience delivering hybrid Oracle and Azure integration solutions.\n\n**Key Skills:**\n\n**Oracle Technologies:** Oracle SOA Suite, Oracle Service Bus (OSB), Oracle BPM, BPEL, Oracle Fusion Middleware, WebLogic Server\n\n**Integration Technologies:** SOA, ESB, SOAP, REST APIs, XML, XSD, WSDL, XSLT, Service Orchestration\n\n**Cloud Technologies:** Azure Logic Apps, Azure Functions, Azure Service Bus, API Management, Azure Data Factory, Databricks\n\n**Tools & Platforms:** Oracle JDeveloper, SOA Composer, GitHub, Terraform, Oracle Database, SQL\n\nFrontend Arts is proud to be an Equal Opportunity Employer. We celebrate diversity and are committed to creating an inclusive environment for all employees and contractors. All qualified applicants will receive consideration for employment without regard to race, color, religion, gender, gender identity or expression, sexual orientation, national origin, genetics, disability, age, or veteran status\n\nWork Location: In person",
+      "salary": "Not disclosed",
+      "url": "https://in.indeed.com/viewjob?jk=4af5fcbedd8b9cf0",
+      "source": "indeed",
+      "date_posted": "2026-12-03"
+    },
+    {
+      "title": "FLEXCUBE Developer",
+      "company": "Ashra Technology",
+      "target_company": false,
+      "matched_company": "",
+      "location": "Hyderabad",
+      "search_location": "Hyderabad",
+      "description": "**Job Title: Oracle FLEXCUBE Technical (IDPE)**\n\n**Location:** Bengaluru/Remote  \n**Experience:** Relevant FLEXCUBE Technical Experience  \n**Notice Period:** Immediate to 30 Days  \n**Rate:** Open\n\n**Job Description:**\n\nLooking for experienced Oracle FLEXCUBE Technical professionals with hands-on expertise in implementation, development, patching, environment configuration, deployment, and technical troubleshooting.\n\n**Key Skills:**\n\n* Oracle FLEXCUBE (FCUBS 14.9) implementation and technical support.\n* OBMA architecture, microservices, and deployment components.\n* Strong Oracle SQL, PL/SQL, Java, and WebLogic.\n* REST/SOAP APIs, JSON, XML, and integrations.\n* FLEXCUBE modules: Core, CIF, CASA, TD, Loans (CL & OBCL), OBVAM, OBLM, OBCM.\n* CI/CD automation, technical testing, and release management.\n* Technical defect resolution and production troubleshooting.\n\n**Priority:** Immediate joiners or candidates with a maximum 30-day notice period.  \nInterested share your resume to akshitha@ashratech.com/8688322632\n\nPay: ₹1,000,000.00 - ₹1,800,000.00 per month\n\nWork Location: In person",
+      "salary": "INR 1000000.0 - 1800000.0",
+      "url": "https://in.indeed.com/viewjob?jk=43a0f78dcc90b662",
+      "source": "indeed",
+      "date_posted": "2026-12-03"
     }
   ]
 }
