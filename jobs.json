@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-02T16:29:56.473166+00:00",
-  "total_checked": 66,
+  "updated_at": "2026-12-03T01:52:55.084938+00:00",
+  "total_checked": 67,
   "matching_jobs": 18,
-  "target_company_matches": 7,
+  "target_company_matches": 6,
   "companies_searched": 50,
   "companies_configured": 50,
   "locations_searched": [
@@ -30,19 +30,6 @@
       "url": "https://in.indeed.com/viewjob?jk=50eec6fb5862b3d2",
       "source": "indeed",
       "date_posted": "2026-11-27"
-    },
-    {
-      "title": "Senior Consultant | Oracle Data Engineering | Bengaluru | Oracle",
-      "company": "Deloitte",
-      "target_company": true,
-      "matched_company": "Deloitte",
-      "location": "Bangalore",
-      "search_location": "Bangalore",
-      "description": "**Job Description – Senior PL/SQL Developer**\n=============================================\n\n**Experience:** 6–8 Years\n\n**Preferred Location:** Bangalore\n\n### **Job Summary**\n\nWe are looking for an experienced **Senior PL/SQL Developer** with 6–8 years of experience in Oracle PL/SQL development, SQL optimization, database performance tuning, and production support. The ideal candidate should have strong expertise in database programming, query optimization, data modeling, and ETL processes.\n\n### **Key Responsibilities**\n\n* Develop, maintain, and optimize complex SQL queries and Oracle PL/SQL programs.\n* Design and develop Stored Procedures, Functions, Packages, Triggers, and Views.\n* Perform SQL query optimization using Execution Plans, Indexing, Materialized Views, and Bulk Collect.\n* Handle database performance tuning, debugging, and troubleshooting.\n* Provide production support and resolve database-related issues.\n* Work on SQL and NoSQL database development and integration.\n* Support data modeling and ETL processes.\n* Collaborate with cross-functional teams in Agile and Waterfall development environments.\n\n### **Required Technical Skills**\n\n* Strong expertise in Oracle SQL and PL/SQL programming.\n* Experience with PostgreSQL, Oracle, DB2, and NoSQL databases.\n* Knowledge of BigQuery, CosmosDB, and DynamoDB.\n* Hands-on experience with SQL Developer, SQL\\*Plus, and TOAD.\n* Expertise in query optimization, performance tuning, and debugging.\n* Familiarity with MS Visio, Microsoft Visual Studio, and SQL Server Management Studio.\n\n### **Preferred Skills**\n\n* Strong analytical and problem-solving abilities.\n* Experience in production support and database troubleshooting.\n* Good communication and stakeholder management skills.\n* Ability to work independently and as part of a team.\n    \n    \n  Education - Btech/Be/mba",
-      "salary": "Not disclosed",
-      "url": "https://in.indeed.com/viewjob?jk=4c454b7cd2fab0e5",
-      "source": "indeed",
-      "date_posted": "2026-11-30"
     },
     {
       "title": "Senior Consulting Software Developer - Extracts (SF,OHPAC)",
@@ -110,6 +97,19 @@
       "date_posted": "2026-12-02"
     },
     {
+      "title": "BRM Developer (Lead BRM Engineer)",
+      "company": "Covalensedigital",
+      "target_company": false,
+      "matched_company": "",
+      "location": "Bangalore",
+      "search_location": "Bangalore",
+      "description": "### **Job Description:**\n\nLead BRM engineer (2 positions) with hands-on Oracle BRM expertise across ECE, PDC, OCOMC and PCRF. Develop and support BRM solutions, handle system integration and provide production support. Requires strong Java, PL/SQL and UNIX/Linux scripting skills.\n\n### **Experience:**\n\n6+ years of Oracle BRM experience\n\n### **Location:**\n\nBengaluru\n\n### **Education:**\n\nB.E./B.Tech or M.E./M.Tech in Computer Science, IT, or a related engineering discipline (or equivalent)",
+      "salary": "Not disclosed",
+      "url": "https://in.indeed.com/viewjob?jk=00f96215262ef0ab",
+      "source": "indeed",
+      "date_posted": "2026-11-26"
+    },
+    {
       "title": "Oracle DBA (RAC, Data Guard) & Oracle Cloud (OCI)",
       "company": "DEUS IT Solutions",
       "target_company": false,
@@ -123,19 +123,6 @@
       "date_posted": "2026-11-26"
     },
     {
-      "title": "Oracle ECE Developer",
-      "company": "Covalensedigital",
-      "target_company": false,
-      "matched_company": "",
-      "location": "Bangalore",
-      "search_location": "Bangalore",
-      "description": "### **Job Description:**\n\nDevelop, customise and support Oracle Communications Elastic Charging Engine (ECE) solutions for real-time charging, rating and balance management. Build charging rules and configurations, integrate ECE with Oracle BRM, PDC and other telecom BSS systems, and support testing, tuning and production issues. Requires strong ECE, Java, SQL and REST/SOAP skills with telecom billing knowledge. Kafka, Unix/Linux and ECE upgrade experience is a plus. Notice: immediate to 30 days.\n\n### **Experience:**\n\n6–10 years\n\n### **Location:**\n\nBengaluru\n\n### **Education:**\n\nB.E./B.Tech or M.E./M.Tech in Computer Science, IT, or a related engineering discipline (or equivalent)",
-      "salary": "Not disclosed",
-      "url": "https://in.indeed.com/viewjob?jk=4f027509246e1269",
-      "source": "indeed",
-      "date_posted": "2026-11-26"
-    },
-    {
       "title": "Oracle BRM Migration Developer / Consultant",
       "company": "Covalensedigital",
       "target_company": false,
@@ -145,6 +132,19 @@
       "description": "### **Job Description:**\n\nDeliver Oracle BRM migration and upgrade projects. Analyse existing BRM configurations, customisations and integrations; migrate, map, validate and reconcile customer, billing and pricing data; and support integration with PDC, ECE and other telecom BSS systems. Develop migration scripts, support testing and production deployment, and ensure data integrity. Requires strong Oracle BRM, C/C++, SQL and Unix/Linux shell scripting skills. Notice: immediate to 30 days.\n\n### **Experience:**\n\n7–10 years\n\n### **Location:**\n\nBengaluru\n\n### **Education:**\n\nB.E./B.Tech or M.E./M.Tech in Computer Science, IT, or a related engineering discipline (or equivalent)",
       "salary": "Not disclosed",
       "url": "https://in.indeed.com/viewjob?jk=321d42c1bb9317b7",
+      "source": "indeed",
+      "date_posted": "2026-11-26"
+    },
+    {
+      "title": "Oracle ECE Developer",
+      "company": "Covalensedigital",
+      "target_company": false,
+      "matched_company": "",
+      "location": "Bangalore",
+      "search_location": "Bangalore",
+      "description": "### **Job Description:**\n\nDevelop, customise and support Oracle Communications Elastic Charging Engine (ECE) solutions for real-time charging, rating and balance management. Build charging rules and configurations, integrate ECE with Oracle BRM, PDC and other telecom BSS systems, and support testing, tuning and production issues. Requires strong ECE, Java, SQL and REST/SOAP skills with telecom billing knowledge. Kafka, Unix/Linux and ECE upgrade experience is a plus. Notice: immediate to 30 days.\n\n### **Experience:**\n\n6–10 years\n\n### **Location:**\n\nBengaluru\n\n### **Education:**\n\nB.E./B.Tech or M.E./M.Tech in Computer Science, IT, or a related engineering discipline (or equivalent)",
+      "salary": "Not disclosed",
+      "url": "https://in.indeed.com/viewjob?jk=4f027509246e1269",
       "source": "indeed",
       "date_posted": "2026-11-26"
     },
