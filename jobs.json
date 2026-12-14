@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13T05:33:59.914935+00:00",
-  "total_checked": 89,
+  "updated_at": "2026-12-14T05:15:58.444462+00:00",
+  "total_checked": 90,
   "matching_jobs": 25,
   "target_company_matches": 8,
   "companies_searched": 50,
@@ -319,19 +319,6 @@
     },
     {
       "title": "JDE Developer Analyst - Full Time",
-      "company": "Centroid Systems, Inc.",
-      "target_company": false,
-      "matched_company": "",
-      "location": "Hyderabad",
-      "search_location": "Hyderabad",
-      "description": "Job Description:  \n  \nDevelop, customize and maintain applications by analyzing requirements and designing solutions, using the appropriate development tools for Oracle's JD Edwards management system, in order to meet the needs of each client.  \n  \nEmployment Type: Full Time  \n  \nExperience : 5-7 years  \n  \n\n* Participation as a developer in implementations and migrations of Oracle's JD Edwards ERP software.\n* Technical analysis of functional requirements that provide technical solutions, times and implications.\n* Development of customized applications and solutions.\n* Development of localizations according to new legal resolutions and new solutions validated by Oracle.\n* Design, development and customization of user interfaces.\n* Execution of tests for the applications.\n* Knowledge of functionalities of modules and standard process circuits.\n* Design, programming and procedures documentation.\n* Prepare technical documentation to contribute to user documentation.\n* Maintenance and support of applications in help desk\n* Incident resolution and monitoring\n* Experience in implementing improvements in circuits\n* Experience in preparing pre-production and production environments in order to implement the developments made.\n\n  \nRequired Skillset:  \nSystems Professional, Systems Engineer, Systems Graduate, Programmer.  \nERP: JD Edwards Enterprise One (versions from XE to 9.2).  \nMedia Objects, Table triggers, UDC, NER, C/C++ BSFN, UBE's, FDA, RDA, OMW, Power Forms, DEBUG, DEBUG C, EDIS, Log interpretation.  \nProgramming Languages: JDE Toolkit, C, C++, PL/SQL.  \nAgile methodologies  \nBI Publisher  \nDatabase: Oracle, SQL Server.  \nTesting tools  \nOperating systems Linux, Windows  \nTechnical English (minimum requirement). Intermediate/advanced English desirable.  \n  \nCOMPETENCES:  \nResponsibility  \nProaction  \nSense of urgency  \nAdaptability  \nCritical thinking  \nAnalytical capacity  \nProblem-solving capacity  \nAttention to detail and attention to the whole  \nCreativity  \nLateral thinking  \nTeamwork  \nCommunication\n\noPwFTg0fon",
-      "salary": "Not disclosed",
-      "url": "https://in.indeed.com/viewjob?jk=3e286706ece17426",
-      "source": "indeed",
-      "date_posted": "2026-12-11"
-    },
-    {
-      "title": "JDE Developer Analyst - Full Time",
       "company": "Centroid",
       "target_company": false,
       "matched_company": "",
@@ -340,6 +327,19 @@
       "description": "**Location:** **Hyderabad, Telangana, India**\n---------------------------------------------\n\n**Department:** **Managed Services**\n------------------------------------\n\n**Type:** **Full Time**\n-----------------------\n\n**Min. Experience:** **Mid Level**\n----------------------------------\n\n  \n\nJob Description:\n  \n  \nDevelop, customize and maintain applications by analyzing requirements and designing solutions, using the appropriate development tools for Oracle's JD Edwards management system, in order to meet the needs of each client.\n  \n  \nEmployment Type: Full Time\n  \n  \nExperience : 5-7 years\n  \n  \n\n* Participation as a developer in implementations and migrations of Oracle's JD Edwards ERP software.\n* Technical analysis of functional requirements that provide technical solutions, times and implications.\n* Development of customized applications and solutions.\n* Development of localizations according to new legal resolutions and new solutions validated by Oracle.\n* Design, development and customization of user interfaces.\n* Execution of tests for the applications.\n* Knowledge of functionalities of modules and standard process circuits.\n* Design, programming and procedures documentation.\n* Prepare technical documentation to contribute to user documentation.\n* Maintenance and support of applications in help desk\n* Incident resolution and monitoring\n* Experience in implementing improvements in circuits\n* Experience in preparing pre-production and production environments in order to implement the developments made.\n\n  \nRequired Skillset:\n  \nSystems Professional, Systems Engineer, Systems Graduate, Programmer.\n  \nERP: JD Edwards Enterprise One (versions from XE to 9.2).\n  \nMedia Objects, Table triggers, UDC, NER, C/C++ BSFN, UBE's, FDA, RDA, OMW, Power Forms, DEBUG, DEBUG C, EDIS, Log interpretation.\n  \nProgramming Languages: JDE Toolkit, C, C++, PL/SQL.\n  \nAgile methodologies\n  \nBI Publisher\n  \nDatabase: Oracle, SQL Server.\n  \nTesting tools\n  \nOperating systems Linux, Windows\n  \nTechnical English (minimum requirement). Intermediate/advanced English desirable.\n  \n  \nCOMPETENCES:\n  \nResponsibility\n  \nProaction\n  \nSense of urgency\n  \nAdaptability\n  \nCritical thinking\n  \nAnalytical capacity\n  \nProblem-solving capacity\n  \nAttention to detail and attention to the whole\n  \nCreativity\n  \nLateral thinking\n  \nTeamwork\n  \nCommunication",
       "salary": "Not disclosed",
       "url": "https://in.indeed.com/viewjob?jk=a1d1b5bb51208656",
+      "source": "indeed",
+      "date_posted": "2026-12-11"
+    },
+    {
+      "title": "JDE Developer Analyst - Full Time",
+      "company": "Centroid Systems, Inc.",
+      "target_company": false,
+      "matched_company": "",
+      "location": "Hyderabad",
+      "search_location": "Hyderabad",
+      "description": "Job Description:  \n  \nDevelop, customize and maintain applications by analyzing requirements and designing solutions, using the appropriate development tools for Oracle's JD Edwards management system, in order to meet the needs of each client.  \n  \nEmployment Type: Full Time  \n  \nExperience : 5-7 years  \n  \n\n* Participation as a developer in implementations and migrations of Oracle's JD Edwards ERP software.\n* Technical analysis of functional requirements that provide technical solutions, times and implications.\n* Development of customized applications and solutions.\n* Development of localizations according to new legal resolutions and new solutions validated by Oracle.\n* Design, development and customization of user interfaces.\n* Execution of tests for the applications.\n* Knowledge of functionalities of modules and standard process circuits.\n* Design, programming and procedures documentation.\n* Prepare technical documentation to contribute to user documentation.\n* Maintenance and support of applications in help desk\n* Incident resolution and monitoring\n* Experience in implementing improvements in circuits\n* Experience in preparing pre-production and production environments in order to implement the developments made.\n\n  \nRequired Skillset:  \nSystems Professional, Systems Engineer, Systems Graduate, Programmer.  \nERP: JD Edwards Enterprise One (versions from XE to 9.2).  \nMedia Objects, Table triggers, UDC, NER, C/C++ BSFN, UBE's, FDA, RDA, OMW, Power Forms, DEBUG, DEBUG C, EDIS, Log interpretation.  \nProgramming Languages: JDE Toolkit, C, C++, PL/SQL.  \nAgile methodologies  \nBI Publisher  \nDatabase: Oracle, SQL Server.  \nTesting tools  \nOperating systems Linux, Windows  \nTechnical English (minimum requirement). Intermediate/advanced English desirable.  \n  \nCOMPETENCES:  \nResponsibility  \nProaction  \nSense of urgency  \nAdaptability  \nCritical thinking  \nAnalytical capacity  \nProblem-solving capacity  \nAttention to detail and attention to the whole  \nCreativity  \nLateral thinking  \nTeamwork  \nCommunication\n\noPwFTg0fon",
+      "salary": "Not disclosed",
+      "url": "https://in.indeed.com/viewjob?jk=3e286706ece17426",
       "source": "indeed",
       "date_posted": "2026-12-11"
     }
