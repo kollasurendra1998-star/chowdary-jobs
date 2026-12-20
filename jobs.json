@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-19T04:05:11.759128+00:00",
-  "total_checked": 72,
-  "matching_jobs": 21,
-  "target_company_matches": 4,
+  "updated_at": "2026-12-20T04:05:37.930774+00:00",
+  "total_checked": 71,
+  "matching_jobs": 20,
+  "target_company_matches": 5,
   "companies_searched": 50,
   "companies_configured": 50,
   "locations_searched": [
@@ -18,6 +18,19 @@
   "successful_searches": 8,
   "failed_searches": 0,
   "jobs": [
+    {
+      "title": "T&T- HC- HRT- PeopleSoft- Senior Consultant- PAN India",
+      "company": "Deloitte",
+      "target_company": true,
+      "matched_company": "Deloitte",
+      "location": "Bangalore",
+      "search_location": "Bangalore",
+      "description": "**T&T- HC- HRT- PeopleSoft- Senior Consultant- PAN India**\n  \n• **Job requisition ID** : 119467\n  \n• **Location**: Bengaluru\n  \n• **Entity**: Deloitte Touche Tohmatsu India LLP\n\n**Job Summary:**\n\n* We are looking for an experienced PeopleSoft HCM Techno-Functional Consultant to support end-to-end implementation, enhancement, and support activities within the PeopleSoft Human Capital Management suite.\n* The ideal candidate will have strong functional knowledge across HCM modules along with technical expertise in PeopleTools and related technologies to design and deliver high-quality solutions aligned with business needs.\n  \n\n  \n\n**Key Responsibilities:**\n\n* Collaborate with business users to understand HR processes and translate them into PeopleSoft HCM solutions.\n* Provide techno-functional support across multiple PeopleSoft HCM modules such as Core HR, Payroll, Time & Labor, Benefits, Absence Management, and Recruiting.\n* Perform system configuration, customization, and functional setup of HCM modules.\n* Develop and troubleshoot PeopleCode, Application Engine programs, Component Interfaces, SQRs, Integration Broker, and Workflow.\n* Participate in fit-gap analysis, design, testing (unit, system, and UAT), deployment, and post-production support.\n* Work closely with developers, functional consultants, and HR stakeholders to ensure seamless solution delivery.\n* Support PeopleSoft upgrades, patches, and PUM image application.\n* Develop and maintain system documentation, configuration guides, and technical specifications.\n* Troubleshoot and resolve production issues, ensuring system stability and process efficiency.\n  \n\n  \n\n**Required Skills & Qualifications:**\n\n* Bachelor’s degree in Computer Science, Information Systems, or related field.\n* 5+ years of experience in PeopleSoft HCM techno-functional roles.\n* Strong functional knowledge of at least two or more HCM modules (e.g., Core HR, Payroll, Benefits, Absence Management, Time & Labor).\n* Technical proficiency with PeopleTools 8.x, PeopleCode, Application Engine, Component Interface, SQR, and Integration Broker.\n* Good understanding of PeopleSoft HCM architecture, security, reporting, and workflow design.\n* Experience with PeopleSoft 9.2 and PUM/Tools upgrades.\n* Strong problem-solving, analytical, and communication skills.\n* Ability to work independently as well as collaboratively in a team environment.\n  \n\n  \n\n**Preferred Skills:**\n\n* Experience integrating PeopleSoft HCM with external systems or Oracle Cloud HCM.\n* Exposure to global HR, multi-country payroll, or compliance configurations.\n* Familiarity with SQL/PLSQL, Oracle Database, and reporting tools (e.g., BI Publisher).\n* Prior experience with Agile or hybrid project delivery models.",
+      "salary": "Not disclosed",
+      "url": "https://in.indeed.com/viewjob?jk=b5addda84e8aa45b",
+      "source": "indeed",
+      "date_posted": "2026-12-14"
+    },
     {
       "title": "Oracle Applications Functional Analyst - FinTech, FinTech OFA CashApp",
       "company": "Amazon.com",
@@ -72,19 +85,6 @@
     },
     {
       "title": "Oracle AI Developer",
-      "company": "CKTECH SOLUTION",
-      "target_company": false,
-      "matched_company": "",
-      "location": "Bangalore",
-      "search_location": "Bangalore",
-      "description": "**Experience**  \n5 – 8 Years\n\n**Required Qualifications:**\n\n* Strong hands-on experience in building AI agents with Oracle Fusion AI Studio\n* Hand-on experience in Oracle Cloud Infrastructure (OCI) services (GenAI Service, Functions, API Gateway, Data Science, Autonomous DB, OIC AI Data Platform).\n* Hands-on experience in OIC/ VBCS/ BI Publisher/ Redwood UI extensions PaaS development\n* Hands-on experience in Python, SQL, REST APIs\n* Experience with Oracle ERP Cloud (Financials/ SCM)\n* Exposure to broader concepts of AI/ML or Generative AI, Agentic AI solutioning.\n* Conceptual understanding of LLMs, embeddings, RAG, multi-agent systems, and integration with enterprise apps.\n* Familiarity with RBAC security, compliance, and governance in Fusion cloud\n\n**Good to have Qualifications:**\n\n* Exposure to cross-cloud AI ecosystems (AWS, Azure, GCP) alongside OCI.\n* Knowledge of modern AI frameworks (LangChain, LangGraph, NVIDIA NIM, Hugging Face)\n\nPay: From ₹1,000,000.00 per year\n\nWork Location: Hybrid remote in Bengaluru, Karnataka",
-      "salary": "INR 1000000.0 - ?",
-      "url": "https://in.indeed.com/viewjob?jk=1fe2ce8b0047652f",
-      "source": "indeed",
-      "date_posted": "2026-12-14"
-    },
-    {
-      "title": "Oracle AI Developer",
       "company": "Ananta Services",
       "target_company": false,
       "matched_company": "",
@@ -121,19 +121,6 @@
       "url": "https://in.indeed.com/viewjob?jk=d452ff72b9287248",
       "source": "indeed",
       "date_posted": "2026-12-14"
-    },
-    {
-      "title": "Oracle Incentive compensation Trainee",
-      "company": "Motorola Solutions",
-      "target_company": false,
-      "matched_company": "",
-      "location": "Bangalore",
-      "search_location": "Bangalore",
-      "description": "**Company Overview**\n--------------------\n\nAt Motorola Solutions, we believe that everything starts with our people. We’re a global close-knit community, united by the relentless pursuit to help keep people safer everywhere. We build and connect technologies to help protect people, property and places. Our solutions foster the collaboration that’s critical for safer communities, safer schools, safer hospitals, safer businesses, and ultimately, safer nations. Connect with a career that matters, and help us build a safer future.\n\n  \n\n**Department Overview**\n-----------------------\n\nWould you like to become a part of a company that uses the newest technology platforms in communications, software, video and services? Do you want to work with people who help save other people’s lives? Do you consider yourself to be a creative thinker and complex problem solver? If the answer is yes, join our rapidly expanding IT team.\n  \nOur IT organization isn’t just here to support our business. We’re here to reinvent it – by changing the way our customers, partners and employees interact with our company. To do that, we’re looking for people who bring great ideas and who make our partners’ ideas better. Curious minds focused on outcomes to creatively solve business problems, and people who not only embrace change, but accelerate it.\n\n**Job Description**\n-------------------\n\nAs an Incentive Compensation Developer Intern, you will work alongside experienced technical consultants and software engineers to implement, configure, and optimize incentive compensation systems.\n\nYou will gain hands-on experience in enterprise application development, data integration, and business process automation. You are responsible to accomplish the task asigned by supervisor.\n\nSupport the integration of incentive compensation systems with other enterprise applications using modern software tools.\n\nDeep dive into various layers of the technology stack to advance next-generation cloud applications, utilizing AI, data warehouse tools, and open-source technologies.\n\n  \n\n**Basic Requirements**\n----------------------\n\nCurrently pursuing a Bachelors or Masters degree with Computer Science, Information Technology\n\nStrong analytical, problem-solving, and collaboration skills.\n\nFundamental knowledge of database management, SQL, Python, Java, C++ and enterprise architectures.\n\nCurious to Learn technical skills related to the industry\n\n  \n\n**Travel Requirements**\n-----------------------\n\nNone\n\n**Relocation Provided**\n-----------------------\n\nNone\n\n**Position Type**\n-----------------\n\nIntern\n\n**Referral Payment Plan**\n-------------------------\n\nNo\n\n***EEO Statement***\n\nMotorola Solutions is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion or belief, sex, sexual orientation, gender identity, national origin, disability, veteran status or any other legally-protected characteristic.\n\nWe are proud of our people-first and community-focused culture, empowering every Motorolan to be their most authentic self and to do their best work to deliver on the promise of a safer world. If you’d like to join our team but feel that you don’t quite meet all of the preferred skills, we’d still love to hear why you think you’d be a great addition to our team.",
-      "salary": "Not disclosed",
-      "url": "https://in.indeed.com/viewjob?jk=a73cd0e68d20509b",
-      "source": "indeed",
-      "date_posted": "2026-12-15"
     },
     {
       "title": "Oracle Integration Cloud Developer (PPM)",
