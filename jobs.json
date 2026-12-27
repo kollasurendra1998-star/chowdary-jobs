@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-26T04:11:35.160874+00:00",
-  "total_checked": 68,
-  "matching_jobs": 16,
+  "updated_at": "2026-12-27T04:16:44.294698+00:00",
+  "total_checked": 70,
+  "matching_jobs": 17,
   "target_company_matches": 10,
   "companies_searched": 50,
   "companies_configured": 50,
@@ -212,6 +212,19 @@
       "url": "https://in.indeed.com/viewjob?jk=fca2c53a24401bfe",
       "source": "indeed",
       "date_posted": "2026-12-23"
+    },
+    {
+      "title": "Principal specialist - DOT NET Development",
+      "company": "KIDDE-DEUGRA Brandschutzsysteme GmbH",
+      "target_company": false,
+      "matched_company": "",
+      "location": "Bangalore",
+      "search_location": "Bangalore",
+      "description": "**Date Posted:**\n\n2026-12-16&#xa;&#xa;\n\n**Country:**\n\nIndia&#xa;&#xa;\n\n**Location:**\n\nIN-KA-BENGALURU-NORTHGATE ~ Sy No 2/2 Venkatala Village ~ SY NO 2/2 VENKATALA VILLAGE, Yelahanka Hobli&#xa;&#xa;\n\n**Position Role Type:**\n\nHybrid\n\nAt RTX, the world's largest aerospace and defense company, 185,000 great minds are united by purpose and inspired to make a difference solving the world’s most complex problems. With our three market leading businesses, world-class operations and investments in research and development, we offer capabilities and opportunity no one else can. Together, we push the boundaries of known science and find new ways to connect and protect our world. Join us and help shape the future of aerospace and defense.\n\n**What YOU will do**\n\nDesign and develop Digital Technology projects aligned with HR groups using DOT NET, Oracle PL/SQL and UNIX.\n\nGather, analyze, design, and develop data integrations, applications using html/JavaScript/Oracle mod PL/SQL, DOT NET, and UNIX.\n\nProvide technical leadership on integrations/application development focusing on workshops, and partnering with conversion leads, IT leads, and local BU resources to ensure a holistic design and solution.\n\nEnhance the IT processes and design approaches to meet project and business needs and deadlines.\n\nEngage in Oracle, PL/SQL, UNIX, DOT NET, SQL SERVER applications development, Integrations HUB, and ADP integrations within RTX environment.\n\nIdentify opportunities in the overall project methodology for technical or process improvements to facilitate agile development, shorter timelines, and more robust integrations.\n\nOversee resource planning, capacity management, budgeting, and project prioritization to balance business demands, technical constraints, and organizational objectives.\n\nEstablish and continuously improve development methodologies, delivery processes, and operational standards to increase agility, reduce delivery timelines, and enhance system reliability.\n\nEvaluate emerging technologies and vendor capabilities, recommending innovative solutions that maximize the value of existing investments and improve the overall HR and Payroll technology ecosystem.\n\nEnsure compliance with corporate security, audit, data privacy, and regulatory requirements while maintaining a robust and secure application landscape.\n\nSupport the Workday, ADP integration requirements across countries.\n\nCommunicate and work with HR, Payroll and Digital leadership teams accordingly to manage resource and system constraints, while supporting the project timeline goals.\n\nEnsure processing and system improvements, developing strong relationships with other members of the HR Digital team, HR, and Payroll teams to facilitate integration delivery and support.\n\nProvide innovative technology solutions for the overall system landscape and architecture.\n\nWork with ADP, Workday, and other partners to explore additional opportunities/value that can be provided to RTX through investments already made.\n\nLead continuous improvement initiatives focused on operational efficiency, system performance, user experience, and long-term sustainability of the HR Digital platform.\n\nDevelop and mentor team members, promote technical excellence, and build organizational capability to support current and future business needs.\n\n**Qualifications You Must Have**\n\nMinimum 5+ years’ experience as a .NET developer with Oracle/SQL Server development.\n\nSoftware Development Life Cycle (SDLC) experience - Requirements, analysis, design, development, testing, and implementation.\n\nProficient in .NET (Core, VB, C#), Oracle PL/SQL, SQL Server, AngularJS, HTML, JavaScript, CSS, and system integration with Workday and ADP.\n\nStrong background in ADO.NET, SAML 2.0, ASP.NET MVC, WCF, Web Services, and IIS (6.0–12.0).\n\nSQL Server Administration.\n\nExperience with Visual Studio, GIT HUB, SSMS, TOAD / Oracle SQL Developer, SSIS, SSRS, Bootstrap, AJAX, and jQuery and in designing and implementing complex .NET applications leveraging SQL Server and/or Oracle PL/SQL objects such as functions, procedures, packages, triggers, views, and sequences.\n\n**Qualifications We Prefer**\n\nA bachelor’s degree on Computer Science, Technology, Engineering or Mathematics (STEM) or related discipline or equivalent combination of related work experience and schooling in lieu of degree.\n\nPlease ensure the role type defined below is appropriate for your needs before applying to this role. This position is classified as:\n\nHybrid: Employees who are working in Hybrid roles will work regularly both onsite and offsite. Ratio of time working onsite will be determined in partnership with your leader.\n\nCandidates will learn more about role type and current site status throughout the recruiting process. For onsite and hybrid roles, commuting to and from the assigned site is the employee’s personal responsibility.\n\nRequires advanced knowledge of work area typically obtained through advanced education combined with experience. May",
+      "salary": "Not disclosed",
+      "url": "https://in.indeed.com/viewjob?jk=357dd86fb5715286",
+      "source": "indeed",
+      "date_posted": "2026-12-24"
     },
     {
       "title": "Lead - Test Engineer ESS",
