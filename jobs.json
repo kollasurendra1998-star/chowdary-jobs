@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-31T04:21:49.600222+00:00",
-  "total_checked": 51,
-  "matching_jobs": 12,
+  "updated_at": "2027-01-01T04:23:40.777532+00:00",
+  "total_checked": 44,
+  "matching_jobs": 11,
   "target_company_matches": 4,
   "companies_searched": 50,
   "companies_configured": 50,
@@ -71,19 +71,6 @@
       "date_posted": "2026-12-30"
     },
     {
-      "title": "Sr. Engineer, Application Development 4B",
-      "company": "Genpact",
-      "target_company": false,
-      "matched_company": "",
-      "location": "Bangalore",
-      "search_location": "Bangalore",
-      "description": "Sr. Engineer, Application Development\n\n**Ready to turn bold ideas into real-world impact?**  \nAt Genpact, we don’t just adapt to change, we lead it. AI and digital innovation are transforming the way businesses work, and we’re at the forefront of it. Genpact’s AI Gigafactory, our industry-first accelerator, exemplifies how we scale advanced technology solutions to help global enterprises work smarter, grow faster, and transform at scale. Whether tackling complex challenges through large-scale models or agentic AI, our breakthrough solutions tackle companies’ most complex challenges.  \n  \nIf you thrive in a fast-moving, innovation-driven environment, love building and deploying cutting-edge AI solutions, and want to push the boundaries of what’s possible, this is your moment.  \n  \nGenpact (NYSE: G) is an agentic and advanced technology solutions company. We leverage process intelligence and artificial intelligence to deliver measurable outcomes. With a strong partner ecosystem and decades of client trust, we provide innovative solutions that transform how businesses run. Powered by a team with an active learning mindset and client centricity at its core, we deliver lasting value for the world’s leading enterprises.  \nGet to know us at genpact.com and on LinkedIn, YouTube, X, and Facebook.\n\n**Job Description**\n\nWe are seeking a highly skilled Full Stack Developer with strong expertise in Java-based backend development and modern frontend frameworks. The ideal candidate will have experience building scalable enterprise applications, working across the technology stack, and leveraging AI technologies to drive innovative solutions.\n\n**Key Responsibilities**\n\n* Design, develop, and maintain scalable web applications and microservices.\n* Build robust backend services using Java and Spring Boot.\n* Develop responsive and user-friendly interfaces using React.\n* Work with MongoDB and DB2 databases for data modeling, optimization, and performance tuning.\n* Collaborate with cross-functional teams to define, design, and deliver new features.\n* Integrate AI/GenAI capabilities into business applications where applicable.\n* Ensure application security, reliability, and performance through best engineering practices.\n* Participate in code reviews, testing, and release activities.\n* Troubleshoot production issues and provide timely resolutions.\n\n**Required Skills & Qualifications**\n\n* Strong expertise in **Java** and **Spring Boot**.\n* Strong frontend development experience using **React**.\n* Experience with **MongoDB** and **DB2** databases.\n* Knowledge of **AI/Generative AI technologies** and their application in enterprise solutions.\n* Experience with **REST APIs**, **Microservices Architecture**, and enterprise application development.\n* Good understanding of software design patterns and object-oriented programming principles.\n* Strong analytical, problem-solving, and debugging skills.\n* Excellent communication and collaboration abilities.\n\n**Preferred Skills**\n\n* Experience with cloud platforms such as AWS, Azure, or GCP.\n* Familiarity with CI/CD pipelines and DevOps practices.\n* Knowledge of Docker, Kubernetes, and containerized deployments.\n* Experience working in Agile/Scrum environments.\n\n**Work Location**\n\n* Hyderabad or Bangalore\n* Work from Office\n\n**Recruiter Focus Areas**\n\n* Strong Full Stack development background.\n* Hands-on expertise in Java, Spring Boot, React, MongoDB, and DB2.\n* Exposure to AI/GenAI technologies and their practical implementation.\n* Experience developing scalable, high-performance enterprise applications.\n* Ability to work effectively in a collaborative, fast-paced environment.\n\n**Qualifications**\n\nBachelors - Computer Engineering, Bachelors - Computer Science, Bachelors - Information Technology, Masters - Software Engineering\n\n**Certifications**\n\nOracle Certified Professional - Java SE 8 Programmer - KodNest\n\n**Required Skills**\n\nAgentic AI, Agile Methodology, Client Relations, Collaboration Tools, Database Server, Design Thinking, Executive Presence, Generative AI, Greenplum Database, Inclusion, Microsoft Power BI, Microsoft SQL Developer, Microsoft SQL Server, Microsoft SQL Server Reporting Services, MySQL, Oracle Enterprise Resource Planning (ERP) Systems, Personal Effectiveness, PL/SQL (Programming Language), SQL Server Integration Services (SSIS), Stored Procedures, Storytelling\n\n**Language**\n\nEnglish (Required)\n\n**Language Proficiency -**\n\nEnglish (OVERALL - Proficient - C2)\n\n**Additional Job Location -**\n\n**Job Type**\n\nRegular\n\n**Master Skill List -**\n\nApplication Development\n\n**Remote Type -**\n\nHybrid\n\n**Work Shift -**\n\nDay Job (India)\n\n**Why join Genpact?**  \n\n* **Lead AI-powered transformation** – Drive innovation and solve real-world business challenges that matter\n* **Make an impact** – Help global enterprises solve business challenges that matter\n* **Accelerate your career** – Gain hands-on experience, mentorship, and world-class learning opportunities to stay ahead\n* **Work ",
-      "salary": "Not disclosed",
-      "url": "https://in.indeed.com/viewjob?jk=3cca8aea60a69609",
-      "source": "indeed",
-      "date_posted": "2026-12-28"
-    },
-    {
       "title": "Development Engineer – WUI TripleA Plus (TAP)",
       "company": "Kyndryl",
       "target_company": false,
@@ -129,9 +116,9 @@
       "matched_company": "",
       "location": "Hyderabad",
       "search_location": "Hyderabad",
-      "description": "OIC Developer JD - WalkingTree Technologies\n\n* 5+ years of experience with Oracle Integration Cloud Expert-level understanding of:\n* OIC development and deployment using various connectors and adapters.\n* Data mapping and transformation techniques using tools like Oracle Data Integrator (ODI).\n* Writing complex SQL queries and optimization techniques\n* Scripting languages like Shell or Python (preferred).\n* Strong understanding of Cloud-based deployment and DevOps practices for OIC.\n* REST/SOAP web services development and protocols.\n* Software Development Life Cycle (SDLC) methodologies.\n* Software design principles and architecture concepts.\n* Version control systems (e.g., Git).\n\nPay: Up to ₹2,000,000.00 per year\n\nWork Location: Hybrid remote in Hyderabad, Telangana",
+      "description": "OIC Developer JD - WalkingTree Technologies\n\n* 5+ years of experience with Oracle Integration Cloud Expert-level understanding of:\n* OIC development and deployment using various connectors and adapters.\n* Data mapping and transformation techniques using tools like Oracle Data Integrator (ODI).\n* Writing complex SQL queries and optimization techniques\n* Scripting languages like Shell or Python (preferred).\n* Strong understanding of Cloud-based deployment and DevOps practices for OIC.\n* REST/SOAP web services development and protocols.\n* Software Development Life Cycle (SDLC) methodologies.\n* Software design principles and architecture concepts.\n* Version control systems (e.g., Git).\n\nPay: Up to ₹2,000,000.00 per year\n\nWork Location: Hybrid remote in Hyderabad, Telangana 500099",
       "salary": "INR ? - 2000000.0",
-      "url": "https://in.indeed.com/viewjob?jk=23c32f0e36fad36d",
+      "url": "https://in.indeed.com/viewjob?jk=ba9b86ec5731f0da",
       "source": "indeed",
       "date_posted": "2026-12-28"
     },
